@@ -215,6 +215,13 @@ The goal reward overrides the ordinary landing-event reward. In Shield mode, a s
 
 ### 4.5 Fixed reference boards
 
+<p align="center">
+<img width="1548" height="756" alt="dynamic_heldout_success" src="https://github.com/user-attachments/assets/cbe307f2-e675-44c9-a256-27173ae3ef3f" />
+<img width="1548" height="756" alt="competitive_win_rate" src="https://github.com/user-attachments/assets/d986961e-8dcf-49ca-8632-af2492d288a7" />
+<img width="1548" height="756" alt="core_discounted_return" src="https://github.com/user-attachments/assets/84a6171d-bae3-4e98-a19c-95d0281f8099" />
+</p>
+
+
 The following fixed board maps are the project reference boards used by the core experiments and planning oracles.
 
 | Board size | Snakes (head → tail) | Ladders (bottom → top) | BFS minimum moves | Finite-horizon DP return |
