@@ -236,6 +236,10 @@ The following fixed board maps are the project reference boards used by the core
 
 ## 5. Environment Modes
 
+<img width="567" height="349" alt="Screenshot 2026-12-06 165801" src="https://github.com/user-attachments/assets/9117b856-20de-4f2f-81bb-55b6d218acbd" />
+<img width="303" height="895" alt="Screenshot 2026-12-06 165744" src="https://github.com/user-attachments/assets/263f03f7-8de9-432e-b7a2-f661c3acce54" />
+
+
 DiceMind progresses from a deterministic single-player environment to four advanced variants.
 
 ### 5.1 Deterministic Core
