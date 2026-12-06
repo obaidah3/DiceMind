@@ -1,6 +1,7 @@
 <div align="center">
 
 # DiceMind
+<img width="1918" height="894" alt="Screenshot 2026-12-06 165721" src="https://github.com/user-attachments/assets/44ef651e-da2c-4557-96b0-8137b99fe503" />
 
 ### Smart Dice Board Game Powered by Reinforcement Learning
 
@@ -524,9 +525,14 @@ The five-seed design limits statistical power. Checkpoints, episodes, and dynami
 
 ## 10. Interactive Application
 
+<img width="669" height="799" alt="agent-comparison" src="https://github.com/user-attachments/assets/a93ab6cd-f720-4f30-a810-4b2580f68bcd" />
+
 The Stage 08 application is a Streamlit-based interactive lab. It brings game play, trained-agent inference, benchmark inspection, and model metadata into a single browser interface.
 
 ### 10.1 Application workspaces
+
+<img width="1618" height="896" alt="Screenshot 2026-12-06 171902" src="https://github.com/user-attachments/assets/47e7b571-8f6e-4045-acfa-025f8de45e77" />
+<img width="1616" height="557" alt="Screenshot 2026-12-06 171918" src="https://github.com/user-attachments/assets/770eb72e-31d5-4f8d-8f75-cc4293342bd0" />
 
 | Workspace | What it does |
 |---|---|
@@ -548,6 +554,7 @@ The Stage 08 application is a Streamlit-based interactive lab. It brings game pl
 The 180-policy library contains DQN, PPO, and A2C policies for the four advanced modes. The deterministic core is available for manual and baseline play; there is no deterministic-core policy in this 180-model advanced library.
 
 ### 10.3 Inference and model loading
+<img width="1391" height="682" alt="Screenshot 2026-12-06 172056" src="https://github.com/user-attachments/assets/8b208135-b95b-41d0-9a37-da446a3d9058" />
 
 - Inference runs on CPU; a GPU is not required for the interactive app.
 - Models use Stable-Baselines3 `2.9.2` archive format.
