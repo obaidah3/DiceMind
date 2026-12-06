@@ -238,6 +238,10 @@ The following fixed board maps are the project reference boards used by the core
 
 <img width="567" height="349" alt="Screenshot 2026-12-06 165801" src="https://github.com/user-attachments/assets/9117b856-20de-4f2f-81bb-55b6d218acbd" />
 <img width="303" height="895" alt="Screenshot 2026-12-06 165744" src="https://github.com/user-attachments/assets/263f03f7-8de9-432e-b7a2-f661c3acce54" />
+<img width="1100" height="385" alt="board_30" src="https://github.com/user-attachments/assets/6b9ac19e-679f-44a8-b780-8833fa9bab97" />
+<img width="1100" height="450" alt="board_50" src="https://github.com/user-attachments/assets/d991c386-b85d-4b61-bcc3-94a7da734cb7" />
+<img width="1100" height="901" alt="board_100" src="https://github.com/user-attachments/assets/f0c797c9-6325-441c-b9d2-7187ab7d4e36" />
+
 
 
 DiceMind progresses from a deterministic single-player environment to four advanced variants.
