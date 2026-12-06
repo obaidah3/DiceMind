@@ -1,0 +1,217 @@
+[
+  {
+    "detail": "found 180 completed runs",
+    "passed": true,
+    "test": "full advanced run matrix"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "unique run IDs"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "exact training interactions"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "180 x 51,200 total interactions"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "all modes represented"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "all algorithms represented"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "all board sizes represented"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "five independent final seeds per cell"
+  },
+  {
+    "detail": "expected 26 points per run",
+    "passed": true,
+    "test": "all post-update checkpoint schedules"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "expected checkpoint total"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "checkpoint coverage for all runs"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "all run manifest rows completed"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "evaluation rows finite"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "no duplicate evaluation episodes"
+  },
+  {
+    "detail": "actual={'test': 1500, 'train': 750, 'validation': 750}, expected={'train': 750, 'validation': 750, 'test': 1500}",
+    "passed": true,
+    "test": "N=30 dynamic held-out evaluation counts"
+  },
+  {
+    "detail": "actual={'test': 1500, 'train': 750, 'validation': 750}, expected={'train': 750, 'validation': 750, 'test': 1500}",
+    "passed": true,
+    "test": "N=50 dynamic held-out evaluation counts"
+  },
+  {
+    "detail": "actual={'test': 1500, 'train': 750, 'validation': 750}, expected={'train': 750, 'validation': 750, 'test': 1500}",
+    "passed": true,
+    "test": "N=100 dynamic held-out evaluation counts"
+  },
+  {
+    "detail": "per-run count should be 100",
+    "passed": true,
+    "test": "stochastic evaluation episode count"
+  },
+  {
+    "detail": "per-run count should be 1",
+    "passed": true,
+    "test": "shield evaluation episode count"
+  },
+  {
+    "detail": "per-run count should be 1",
+    "passed": true,
+    "test": "competitive evaluation episode count"
+  },
+  {
+    "detail": "actual={'competitive': 45, 'dynamic': 9000, 'shield': 45, 'stochastic': 4500}, expected={'stochastic': 4500, 'shield': 45, 'dynamic': 9000, 'competitive': 45}",
+    "passed": true,
+    "test": "exact evaluation matrix coverage"
+  },
+  {
+    "detail": "found 180",
+    "passed": true,
+    "test": "saved model count"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "probe trace artifact exists"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "one replay-verified trace per model"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "all saved model hashes"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "environment preflight artifact exists"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "environment preflight checks"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "baseline evaluation artifact exists"
+  },
+  {
+    "detail": null,
+    "passed": true,
+    "test": "baseline policies cover the four extension modes"
+  },
+  {
+    "detail": "actual={'competitive': 306, 'dynamic': 1200, 'shield': 6, 'stochastic': 900}, expected={'stochastic': 900, 'shield': 6, 'dynamic': 1200, 'competitive': 306}",
+    "passed": true,
+    "test": "exact reference baseline evaluation coverage"
+  },
+  {
+    "detail": "rows=1106226",
+    "passed": true,
+    "test": "training episode rows reconstructed"
+  },
+  {
+    "detail": "runs=180",
+    "passed": true,
+    "test": "training episode provenance covers 180 runs"
+  },
+  {
+    "detail": "all 180 segment counts match completed_training_episodes",
+    "passed": true,
+    "test": "per-run episode counts reconcile"
+  },
+  {
+    "detail": "last completed interaction + partial episode moves = 51,200 for every run",
+    "passed": true,
+    "test": "per-run interaction accounting reconciles"
+  },
+  {
+    "detail": "run_id/mode/board/algorithm/seed populated for every row",
+    "passed": true,
+    "test": "training provenance metadata non-null"
+  },
+  {
+    "detail": "108 rate summary rows within [0,1]; 8 intersected",
+    "passed": true,
+    "test": "rate confidence intervals bounded"
+  },
+  {
+    "detail": "original t-interval endpoints retained for transparency",
+    "passed": true,
+    "test": "unbounded CI endpoints retained"
+  },
+  {
+    "detail": "syntax compile passed; sha256=6c9edf965a59db75c80fc24bfbbd87d3a037824d22f3dc73aa37f4659746dbc0",
+    "passed": true,
+    "test": "analysis runner syntax compiles"
+  },
+  {
+    "detail": "65b5e4cc9ecbbd6496f3d5965324ee4637ed4d1cc62534c81143945127b16559",
+    "passed": true,
+    "test": "original training runner matches candidate lock"
+  },
+  {
+    "detail": "all six DataFrame accesses use bracket indexing",
+    "passed": true,
+    "test": "all six Pandas mode references fixed in analysis runner"
+  },
+  {
+    "detail": "8cb7b056410e1747554c1596e6605857576dd5d4e69682a40216cf5665b6e2a0",
+    "passed": true,
+    "test": "candidate lock unchanged"
+  },
+  {
+    "detail": "verified=180/180",
+    "passed": true,
+    "test": "all 180 saved model hashes match"
+  },
+  {
+    "detail": "rows=30",
+    "passed": true,
+    "test": "QA results CSV is valid CSV"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "PASS": 251,
+  "FAIL": 0,
+  "SKIP": 0,
+  "gate": "PASS",
+  "final_runs": 45,
+  "pilot_runs": 18,
+  "final_interactions": 2304000,
+  "pilot_interactions": 73728,
+  "checkpoints": 1170,
+  "completed_episodes": 340435,
+  "hyperparameters": {
+    "DQN": {
+      "learning_rate": 0.001,
+      "buffer_size": 50000,
+      "learning_starts": 512,
+      "batch_size": 64,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 512,
+      "exploration_initial_eps": 1.0,
+      "exploration_final_eps": 0.05,
+      "exploration_fraction": 0.8
+    },
+    "PPO": {
+      "learning_rate": 0.0003,
+      "n_steps": 256,
+      "batch_size": 64,
+      "n_epochs": 10,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.01
+    },
+    "A2C": {
+      "learning_rate": 0.0007,
+      "n_steps": 32,
+      "gae_lambda": 0.95,
+      "ent_coef": 0.01
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cpu",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2"
+  },
+  "checkpoint_semantics": "post-update; initial before training",
+  "device": "cpu",
+  "threads": 1
+}

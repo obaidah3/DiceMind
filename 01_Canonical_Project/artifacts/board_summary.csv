@@ -1,0 +1,4 @@
+board,transitions,bfs_moves,reference_path_reward,reference_path_discounted_return,optimal_discounted_return
+30,174,3,140.0,133.48999999999998,133.49
+50,294,4,160.0,149.4853,149.4853
+100,594,8,177.0,150.61017375099297,150.610173750993

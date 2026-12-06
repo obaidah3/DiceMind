@@ -1,0 +1,74 @@
+[
+  {
+    "board": 30,
+    "bfs_moves": 3,
+    "bfs_dice": [
+      2,
+      4,
+      5
+    ],
+    "bfs_path": [
+      1,
+      12,
+      25,
+      30
+    ],
+    "finite_horizon": 60,
+    "finite_optimal_return": 133.49,
+    "finite_dp_moves": 3,
+    "finite_dp_success": true,
+    "stationary_optimal_return": 133.49
+  },
+  {
+    "board": 50,
+    "bfs_moves": 4,
+    "bfs_dice": [
+      2,
+      5,
+      6,
+      4
+    ],
+    "bfs_path": [
+      1,
+      12,
+      30,
+      46,
+      50
+    ],
+    "finite_horizon": 100,
+    "finite_optimal_return": 149.4853,
+    "finite_dp_moves": 4,
+    "finite_dp_success": true,
+    "stationary_optimal_return": 149.4853
+  },
+  {
+    "board": 100,
+    "bfs_moves": 8,
+    "bfs_dice": [
+      3,
+      5,
+      5,
+      3,
+      5,
+      3,
+      6,
+      6
+    ],
+    "bfs_path": [
+      1,
+      4,
+      26,
+      47,
+      50,
+      72,
+      75,
+      94,
+      100
+    ],
+    "finite_horizon": 200,
+    "finite_optimal_return": 150.610174,
+    "finite_dp_moves": 8,
+    "finite_dp_success": true,
+    "stationary_optimal_return": 150.610174
+  }
+]

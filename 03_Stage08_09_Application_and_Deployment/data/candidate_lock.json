@@ -1,0 +1,17 @@
+{
+  "input_manifest_sha256": "42fb0ad87601dea59959b2d96433e5c511dfb4fae8062450b2366397574d3b0e",
+  "protocol_sha256": "4bbc00772b9b8e5d83a9e0c34375f88c5001a67df1d02451c0b8a479af68a422",
+  "runner_sha256": "65b5e4cc9ecbbd6496f3d5965324ee4637ed4d1cc62534c81143945127b16559",
+  "runtime_versions": {
+    "Pillow": "11.3.0",
+    "device": "cpu",
+    "gymnasium": "1.4.0",
+    "matplotlib": "3.10.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "python": "3.13.18",
+    "stable_baselines3": "2.9.2",
+    "torch": "2.14.1+cpu",
+    "torch_threads": 1
+  }
+}

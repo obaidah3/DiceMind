@@ -1,0 +1,176 @@
+{
+  "created_at_utc": "2026-12-05T11:13:28Z",
+  "hyperparameters": {
+    "A2C": {
+      "ent_coef": 0.01,
+      "gae_lambda": 0.95,
+      "learning_rate": 0.0007,
+      "n_steps": 32
+    },
+    "DQN": {
+      "batch_size": 64,
+      "buffer_size": 50000,
+      "exploration_final_eps": 0.05,
+      "exploration_fraction": 0.8,
+      "exploration_initial_eps": 1.0,
+      "gradient_steps": 1,
+      "learning_rate": 0.001,
+      "learning_starts": 512,
+      "target_update_interval": 512,
+      "train_freq": 4
+    },
+    "PPO": {
+      "batch_size": 64,
+      "clip_range": 0.2,
+      "ent_coef": 0.01,
+      "gae_lambda": 0.95,
+      "learning_rate": 0.0003,
+      "n_epochs": 10,
+      "n_steps": 256
+    }
+  },
+  "input_project_manifest_sha256": "42fb0ad87601dea59959b2d96433e5c511dfb4fae8062450b2366397574d3b0e",
+  "input_project_status": {
+    "dynamic_split_checks": [
+      {
+        "all_states_reach_goal": true,
+        "board": 30,
+        "test": 100,
+        "train": 200,
+        "unique": 350,
+        "validation": 50
+      },
+      {
+        "all_states_reach_goal": true,
+        "board": 50,
+        "test": 100,
+        "train": 200,
+        "unique": 350,
+        "validation": 50
+      },
+      {
+        "all_states_reach_goal": true,
+        "board": 100,
+        "test": 100,
+        "train": 200,
+        "unique": 350,
+        "validation": 50
+      }
+    ],
+    "input_manifest_entries": 160,
+    "input_manifest_hash_failures": 0,
+    "input_manifest_sha256": "42fb0ad87601dea59959b2d96433e5c511dfb4fae8062450b2366397574d3b0e",
+    "last_approved_stage": 6,
+    "readme_note": "README.md has an older stage summary; project_status.json and canonical manifests are authoritative.",
+    "stage03_runs_reused": 30,
+    "stage04_runs_reused": 45,
+    "stage05_qa": {
+      "FAIL": 0,
+      "PASS": 1431,
+      "SKIP": 0,
+      "boards": 1050,
+      "gate": "PASS",
+      "official_checks": 24,
+      "smoke_interactions": 36864,
+      "smoke_runs": 36,
+      "versions": {
+        "gymnasium": "1.4.0",
+        "numpy": "2.4.6",
+        "python": "3.13.18",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cpu"
+      }
+    },
+    "stage05_smoke_runs_not_used_as_final_results": 36,
+    "stage06_comparison_records_reused": 90,
+    "stage06_qa": {
+      "FAIL": 0,
+      "PASS": 1440,
+      "SKIP": 0,
+      "checkpoints": 2340,
+      "completed_new_episodes": 450481,
+      "control_runs": 30,
+      "gate": "PASS",
+      "new_interactions": 3072000,
+      "new_models": 30,
+      "new_q_tables": 30,
+      "new_runs": 60,
+      "potential_scale": 20.0,
+      "versions": {
+        "gymnasium": "1.4.0",
+        "numpy": "2.4.6",
+        "python": "3.13.18",
+        "stable_baselines3": "2.9.2",
+        "torch": "2.14.1+cpu"
+      }
+    }
+  },
+  "interactions": 9216000,
+  "models": 180,
+  "note": "This candidate is not published to or merged into the canonical DiceMind project. Previous stages remain untouched.",
+  "protocol": {
+    "advanced_modes": [
+      "stochastic",
+      "shield",
+      "dynamic",
+      "competitive"
+    ],
+    "algorithms": [
+      "DQN",
+      "PPO",
+      "A2C"
+    ],
+    "boards": [
+      30,
+      50,
+      100
+    ],
+    "checkpoint_interval": 2048,
+    "checkpoint_probe": "one fixed validation probe per checkpoint; diagnostic only",
+    "competitive_interpretation": "single-agent policy against the fixed deterministic opponent; not MARL",
+    "core_retraining": false,
+    "deterministic_evaluation_episodes_per_run": 1,
+    "dynamic_evaluation": {
+      "test_boards_per_size": 100,
+      "test_is_held_out": true,
+      "train_diagnostic_boards_per_size": 50,
+      "validation_boards_per_size": 50
+    },
+    "expected_advanced_interactions": 9216000,
+    "expected_advanced_runs": 180,
+    "interactions_per_run": 51200,
+    "n_envs": 1,
+    "primary_statistical_unit": "independently trained model seed",
+    "reuse": {
+      "stage03_fixed_runs": 30,
+      "stage04_fixed_runs": 45,
+      "stage06_comparison_records": 90
+    },
+    "stage": 7,
+    "status": "CANDIDATE_NOT_APPROVED",
+    "stochastic_evaluation_episodes_per_run": 100,
+    "test_policy_selection": "no test-set model selection or hyperparameter tuning",
+    "title": "Experimental Benchmarking",
+    "training_device": "cpu",
+    "training_seeds": [
+      42,
+      123,
+      2026,
+      31415,
+      27182
+    ]
+  },
+  "stage": 7,
+  "status": "CANDIDATE_NOT_APPROVED",
+  "title": "Experimental Benchmarking",
+  "versions": {
+    "device": "cpu",
+    "gymnasium": "1.4.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "python": "3.13.18",
+    "stable_baselines3": "2.9.2",
+    "torch": "2.14.1+cpu",
+    "torch_threads": 1
+  }
+}

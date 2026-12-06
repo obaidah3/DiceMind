@@ -1,0 +1,54 @@
+{
+  "release": "DiceMind Stage 08-09 Release Candidate",
+  "created_utc": "2026-12-05T16:00:00Z",
+  "overall_status": "CANDIDATE_READY_FOR_TARGET_RUNTIME_SMOKE_TEST",
+  "stage08": {
+    "python_compile": "PASS",
+    "engine_unit_tests": {
+      "passed": 12,
+      "failed": 0,
+      "status": "PASS"
+    },
+    "saved_advanced_models": 180,
+    "model_sha256_and_zip_crc": "180/180 PASS",
+    "sb3_version_metadata": "180/180 reports 2.9.2",
+    "policy_mlp_shapes": "180/180 PASS",
+    "synthetic_torch_forward_passes": "180/180 PASS",
+    "archived_action_probe_parity": "15/15 PASS",
+    "run_matrix": "180/180",
+    "training_interactions": 9216000,
+    "statistical_summary_rows": 324,
+    "pairwise_comparison_rows": 324,
+    "streamlit_live_launch": "NOT RUN IN BUILD CONTAINER: Streamlit unavailable",
+    "stable_baselines3_model_load": "NOT RUN IN BUILD CONTAINER: Stable-Baselines3 unavailable; must be smoke-tested in target runtime"
+  },
+  "stage09": {
+    "final_report": "DiceMind_Final_Project_Report.docx",
+    "final_report_pages": 6,
+    "final_report_visual_review": "PASS",
+    "presentation": "DiceMind_Final_Presentation.pptx",
+    "presentation_slides": 15,
+    "presentation_visual_review": "PASS",
+    "quickstart_notebook": "notebooks/08_09_Quickstart.ipynb",
+    "user_guide": "docs/USER_GUIDE.md",
+    "deployment_guide": "docs/DEPLOYMENT_GUIDE.md",
+    "provenance_limitations_documented": true
+  },
+  "stage07_inherited_status": {
+    "status": "CANDIDATE_COMPLETE_PENDING_INDEPENDENT_REVIEW",
+    "qa_pass": 43,
+    "qa_fail": 0,
+    "models_hash_verified": 180,
+    "training_runs": 180,
+    "interactions": 9216000,
+    "approval_claimed": false,
+    "provenance_limitation": "Historical Colab runtime history could not be recovered; the exact training-time loaded runner cannot be established conclusively."
+  },
+  "scope_limitations": [
+    "The supplied Stage 07 review bundle omitted the canonical original src/dicemind environment package and official Stage 05 dynamic-board pool.",
+    "Stage 08 therefore uses a standalone adapter reconstructed from documented transition rules and saved policy signatures; it is not represented as the original source implementation.",
+    "Dynamic boards created inside the Stage 08 app are reproducible demo boards, not official Stage 05 held-out boards.",
+    "A fresh Stable-Baselines3 .load() and live Streamlit launch remain target-runtime acceptance tests.",
+    "The canonical MyDrive/DiceMind folder was not accessed or modified."
+  ]
+}

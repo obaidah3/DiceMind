@@ -1,0 +1,97 @@
+{
+  "version": "1.0-proposed",
+  "gamma": 0.97,
+  "max_steps_factor": 2,
+  "rewards": {
+    "goal": 100,
+    "ladder": 20,
+    "normal": -1,
+    "snake": -20,
+    "invalid": -10
+  },
+  "algorithms": [
+    "Q-Learning",
+    "SARSA",
+    "DQN",
+    "PPO",
+    "A2C"
+  ],
+  "training_seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ],
+  "pilot_seeds": [
+    7,
+    19
+  ],
+  "evaluation_seed_base": 100000,
+  "training_interactions": 51200,
+  "checkpoint_interval": 2048,
+  "stochastic_evaluation_episodes": 100,
+  "dynamic_board_counts": {
+    "train": 200,
+    "validation": 50,
+    "test": 100
+  },
+  "dynamic_generator_seed_base": 800000,
+  "rollout_steps": {
+    "PPO": 256,
+    "A2C": 32
+  },
+  "n_envs": 1,
+  "boards": {
+    "30": {
+      "snakes": {
+        "14": 5,
+        "22": 11,
+        "28": 17
+      },
+      "ladders": {
+        "3": 12,
+        "8": 19,
+        "16": 25
+      }
+    },
+    "50": {
+      "snakes": {
+        "14": 5,
+        "23": 10,
+        "34": 21,
+        "42": 29,
+        "48": 37
+      },
+      "ladders": {
+        "3": 12,
+        "8": 20,
+        "17": 30,
+        "27": 39,
+        "36": 46
+      }
+    },
+    "100": {
+      "snakes": {
+        "17": 6,
+        "29": 13,
+        "38": 22,
+        "49": 32,
+        "61": 44,
+        "74": 53,
+        "87": 66,
+        "97": 79
+      },
+      "ladders": {
+        "3": 15,
+        "9": 26,
+        "19": 35,
+        "31": 47,
+        "43": 59,
+        "55": 72,
+        "68": 84,
+        "81": 94
+      }
+    }
+  }
+}

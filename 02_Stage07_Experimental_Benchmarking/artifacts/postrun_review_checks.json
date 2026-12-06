@@ -1,0 +1,89 @@
+{
+  "checks": [
+    {
+      "detail": "rows=1106226",
+      "passed": true,
+      "test": "training episode rows reconstructed"
+    },
+    {
+      "detail": "runs=180",
+      "passed": true,
+      "test": "training episode provenance covers 180 runs"
+    },
+    {
+      "detail": "all 180 segment counts match completed_training_episodes",
+      "passed": true,
+      "test": "per-run episode counts reconcile"
+    },
+    {
+      "detail": "last completed interaction + partial episode moves = 51,200 for every run",
+      "passed": true,
+      "test": "per-run interaction accounting reconciles"
+    },
+    {
+      "detail": "run_id/mode/board/algorithm/seed populated for every row",
+      "passed": true,
+      "test": "training provenance metadata non-null"
+    },
+    {
+      "detail": "108 rate summary rows within [0,1]; 8 intersected",
+      "passed": true,
+      "test": "rate confidence intervals bounded"
+    },
+    {
+      "detail": "original t-interval endpoints retained for transparency",
+      "passed": true,
+      "test": "unbounded CI endpoints retained"
+    },
+    {
+      "detail": "syntax compile passed; sha256=6c9edf965a59db75c80fc24bfbbd87d3a037824d22f3dc73aa37f4659746dbc0",
+      "passed": true,
+      "test": "analysis runner syntax compiles"
+    },
+    {
+      "detail": "65b5e4cc9ecbbd6496f3d5965324ee4637ed4d1cc62534c81143945127b16559",
+      "passed": true,
+      "test": "original training runner matches candidate lock"
+    },
+    {
+      "detail": "all six DataFrame accesses use bracket indexing",
+      "passed": true,
+      "test": "all six Pandas mode references fixed in analysis runner"
+    },
+    {
+      "detail": "8cb7b056410e1747554c1596e6605857576dd5d4e69682a40216cf5665b6e2a0",
+      "passed": true,
+      "test": "candidate lock unchanged"
+    },
+    {
+      "detail": "verified=180/180",
+      "passed": true,
+      "test": "all 180 saved model hashes match"
+    },
+    {
+      "detail": "rows=30",
+      "passed": true,
+      "test": "QA results CSV is valid CSV"
+    }
+  ],
+  "created_at_utc": "2026-12-05T11:43:41Z",
+  "rate_confidence_intervals": {
+    "ci_method": "seed-level Student-t 95% interval; rate intervals intersected with the known parameter space [0,1]; unbounded endpoints retained",
+    "rate_ci_all_within_unit_interval": true,
+    "rate_ci_rows_requiring_intersection": 8,
+    "rate_rows": 108,
+    "summary_rows": 324
+  },
+  "summary": {
+    "FAIL": 0,
+    "PASS": 13,
+    "SKIP": 0
+  },
+  "training_episode_reconstruction": {
+    "per_run_episode_counts_match": true,
+    "per_run_interaction_accounting_match": true,
+    "rows": 1106226,
+    "run_mapping_order": "existing run metadata validated against all run summaries",
+    "runs": 180
+  }
+}

@@ -1,0 +1,13 @@
+id,requirement,stage,acceptance
+R01,Research existing Gymnasium environments,01,Research record and custom-env decision
+R02,"Implement board, state, action, reward, transition",02,"Unit + exhaustive oracle agreement, API checks"
+R03,Three configurations 30/50/100,02,Validated board definitions and renderings
+R04,"Q-Learning, SARSA, epsilon-greedy",03,"Tested updates, learning curves and baseline results"
+R05,"Three DRL algorithms, ideas and justification",04,DQN/PPO/A2C trained and compared
+R06,"Average moves, success, return, convergence",07,Per-run metrics and aggregate report
+R07,Required learning curves and Q vs SARSA,07,Exported figures and CSV data
+R08,BFS optimal path comparison,03/07,Minimum-move and discounted-return references
+R09,Random vs trained demo,08,Replayable trajectories using actual saved policies
+R10,Advanced environment investigation,05,Independent extension experiments
+R11,Reward analysis,06,Controlled reward ablation
+R12,"Report questions, final report and presentation",09,Evidence-linked report and presentation

@@ -1,0 +1,121 @@
+{
+    "project": "DiceMind",
+    "last_approved_stage": 6,
+    "next_stage": 7,
+    "stages": {
+        "01": {
+            "name": "Research & System Design",
+            "status": "APPROVED"
+        },
+        "02": {
+            "name": "Environment Engineering",
+            "status": "APPROVED",
+            "qa": {
+                "PASS": 2191,
+                "FAIL": 0,
+                "SKIP": 0
+            },
+            "integration_gate": "PASS"
+        },
+        "03": {
+            "name": "Classical RL & Baselines",
+            "status": "APPROVED",
+            "qa": {
+                "PASS": 208,
+                "FAIL": 0,
+                "SKIP": 0
+            },
+            "final_runs": 30,
+            "pilot_runs": 12,
+            "final_interactions": 1536000,
+            "review_zip_sha256": "37f9c2a4dc3fd2795e47e2f1027e4c455e4ea9d1dcdefeb2cfd327d4c5b71a74",
+            "independent_model_replays": 30,
+            "verified_episode_records": 226515
+        },
+        "04": {
+            "name": "Deep Reinforcement Learning",
+            "status": "APPROVED",
+            "qa": {
+                "PASS": 251,
+                "FAIL": 0,
+                "SKIP": 0
+            },
+            "final_runs": 45,
+            "pilot_runs": 18,
+            "final_interactions": 2304000,
+            "pilot_interactions": 73728,
+            "checkpoints": 1170,
+            "completed_episodes": 340435,
+            "review_zip_sha256": "e4e52698f27c60dd90e13c9869d7ff15cbd3f1b9e53dcf62eefd64e57a429b7a",
+            "independent_model_replays": 45,
+            "converged_models": {
+                "DQN": 15,
+                "PPO": 9,
+                "A2C": 6
+            }
+        },
+        "05": {
+            "name": "Advanced Environment Engineering",
+            "status": "APPROVED",
+            "qa": {
+                "PASS": 1431,
+                "FAIL": 0,
+                "SKIP": 0
+            },
+            "independent_engine_checks": 1323,
+            "dynamic_boards": 1050,
+            "official_checks": 24,
+            "smoke_runs": 36,
+            "smoke_interactions": 36864,
+            "review_zip_sha256": "5b23a7d90e78d5661e88974e10c70e1c301f62ac9bb189a1fc9bb81d2a91031f",
+            "scope": "Environment engineering and integration only"
+        },
+        "06": {
+            "name": "Reward Engineering",
+            "status": "APPROVED",
+            "qa": {
+                "PASS": 1440,
+                "FAIL": 0,
+                "SKIP": 0
+            },
+            "comparison_runs": 90,
+            "control_runs": 30,
+            "new_runs": 60,
+            "new_interactions": 3072000,
+            "checkpoints": 2340,
+            "completed_new_episodes": 450481,
+            "new_dqn_models": 30,
+            "new_q_tables": 30,
+            "boards": [
+                30,
+                50,
+                100
+            ],
+            "algorithms": [
+                "Q-Learning",
+                "DQN"
+            ],
+            "reward_schemes": [
+                "original",
+                "minimum_moves",
+                "potential"
+            ],
+            "potential_scale": 20.0,
+            "versions": {
+                "python": "3.13.18",
+                "numpy": "2.4.6",
+                "torch": "2.14.1+cpu",
+                "gymnasium": "1.4.0",
+                "stable_baselines3": "2.9.2"
+            },
+            "review_zip_sha256": "5484d757525a0aec976857c7a60b85c96763b68a348d367a0724a0fba24de3e7",
+            "scope": "Fixed-board reward ablation with common original-reward evaluation",
+            "result": "All final policies reached BFS-minimum moves; paired final-outcome deltas were zero"
+        },
+        "07": {
+            "name": "Planning pending",
+            "status": "PENDING"
+        }
+    },
+    "updated_at": "2026-11-27T12:08:05.125637+00:00"
+}

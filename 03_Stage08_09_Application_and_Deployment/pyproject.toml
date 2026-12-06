@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dicemind-interactive-lab"
+version = "1.0.0"
+description = "Interactive application and final documentation bundle for the DiceMind reinforcement-learning project"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy==2.4.6",
+  "pandas==2.2.3",
+  "gymnasium==1.4.0",
+  "stable-baselines3==2.9.2",
+  "streamlit>=1.40,<2.0",
+  "plotly>=5.24,<7.0",
+  "torch>=2.3,<3.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

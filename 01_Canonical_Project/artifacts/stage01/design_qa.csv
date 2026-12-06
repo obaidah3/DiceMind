@@ -1,0 +1,34 @@
+check,passed
+30: correct counts,True
+30: legal jump directions and bounds,True
+30: disjoint jump starts,True
+30: bounded transitions,True
+30: goal reachable from all nonterminal positions,True
+30: BFS reaches goal before cap,True
+30: DP rollout matches capped objective,True
+30: stationary reference finite,True
+50: correct counts,True
+50: legal jump directions and bounds,True
+50: disjoint jump starts,True
+50: bounded transitions,True
+50: goal reachable from all nonterminal positions,True
+50: BFS reaches goal before cap,True
+50: DP rollout matches capped objective,True
+50: stationary reference finite,True
+100: correct counts,True
+100: legal jump directions and bounds,True
+100: disjoint jump starts,True
+100: bounded transitions,True
+100: goal reachable from all nonterminal positions,True
+100: BFS reaches goal before cap,True
+100: DP rollout matches capped objective,True
+100: stationary reference finite,True
+ladder event,True
+snake event,True
+normal event,True
+overshoot event,True
+goal event,True
+75 unique core run IDs,True
+pilot and final training seeds disjoint,True
+rollout budget exact,True
+checkpoint budget exact,True

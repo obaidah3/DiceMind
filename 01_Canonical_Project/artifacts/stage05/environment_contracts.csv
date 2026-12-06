@@ -1,0 +1,13 @@
+board,mode,obs_size,actions,max_steps
+30,stochastic,38,2,60
+30,shield,32,12,60
+30,dynamic,61,6,60
+30,competitive,61,6,60
+50,stochastic,58,2,100
+50,shield,52,12,100
+50,dynamic,101,6,100
+50,competitive,101,6,100
+100,stochastic,108,2,200
+100,shield,102,12,200
+100,dynamic,201,6,200
+100,competitive,201,6,200

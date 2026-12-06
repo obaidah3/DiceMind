@@ -1,0 +1,122 @@
+{
+  "input_manifest_sha256": "f4f0f2d49dcf52dcd4d6031c8411a7b27e3782addcb470ee7f6325349b11cfc3",
+  "inputs": [
+    {
+      "path": "artifacts/board_100.png",
+      "size_bytes": 79340,
+      "sha256": "76ec2b1f0b8f63a3d139038b476896ae35db32136c73dd34306a8691d0fd7bac"
+    },
+    {
+      "path": "artifacts/board_30.png",
+      "size_bytes": 37501,
+      "sha256": "9aa19f19113fa74e4624a38a3d244cc39c48269dd2520ae28328784a58329982"
+    },
+    {
+      "path": "artifacts/board_50.png",
+      "size_bytes": 55357,
+      "sha256": "bc5ceb84aca5ffbf93cae32927d0674e5cc406663bee73a432e702c3b50b0068"
+    },
+    {
+      "path": "artifacts/board_summary.csv",
+      "size_bytes": 239,
+      "sha256": "27fe49f209d7749533e962337fa5f0275749030ce793f0b00351f1452ed9b1b2"
+    },
+    {
+      "path": "artifacts/qa_results.csv",
+      "size_bytes": 106328,
+      "sha256": "a7c5e57ca4d2456fd909bf5bc4f5afa6b858192785b3788d7321b1f002a8fe7a"
+    },
+    {
+      "path": "artifacts/qa_summary.json",
+      "size_bytes": 280,
+      "sha256": "9a0548728d5b2c673b07c5301c6dead9c3c7f690a538708acfd639c9f34e1f2c"
+    },
+    {
+      "path": "artifacts/reference_replay.csv",
+      "size_bytes": 484,
+      "sha256": "2fc4ecb7f05cf91cb5d197548268d6f0bfc8624b7114322e67cd1f9f1b5c18d8"
+    },
+    {
+      "path": "artifacts/stage01/design_qa.csv",
+      "size_bytes": 1170,
+      "sha256": "e830d23b791aa5a96054f62f958c57e6491f2b4edc6ceb819fd4f53eab57bf08"
+    },
+    {
+      "path": "configs/core_run_manifest.csv",
+      "size_bytes": 3633,
+      "sha256": "c23340a3768fc81b052c5e49f947eb8cb1f6bb520a8fcf518e0a662f5f3bc339"
+    },
+    {
+      "path": "configs/project_config.json",
+      "size_bytes": 1522,
+      "sha256": "8354986eebcb62a676a4c0be07d947e117f145850ef791ccd9547d461e7e5fae"
+    },
+    {
+      "path": "configs/reference_oracles.json",
+      "size_bytes": 1091,
+      "sha256": "474a34f1e86dc9f4659daea0b892ee3de4238c7ec80ec166c54281d5ec94bba5"
+    },
+    {
+      "path": "configs/requirements_traceability.csv",
+      "size_bytes": 1065,
+      "sha256": "c0530d35ddb6af8dbfb16b0a53589d7d3a0ff2a15471e5ae258e98bae17fa2cf"
+    },
+    {
+      "path": "docs/README.md",
+      "size_bytes": 437,
+      "sha256": "d647ba56b3e403f2dfd97e535c0f16108be0d7c72c50a7ae8616750d89e872ae"
+    },
+    {
+      "path": "environment_versions.json",
+      "size_bytes": 211,
+      "sha256": "10b773e4d4ce99c24c0ca7146dcdc99821bebe698545a929cc44b6d2361cfdf2"
+    },
+    {
+      "path": "notebooks/01_Research_System_Design.ipynb",
+      "size_bytes": 25746,
+      "sha256": "f852dc21edbad9d1067ba714ca10121db714cf398d09a07729fac4bd6b3f6adb"
+    },
+    {
+      "path": "notebooks/02_Environment_Engineering.ipynb",
+      "size_bytes": 9723,
+      "sha256": "e233c6270c3ed0fcb6d58384df837b54ec9251f6d3c2e15ddae552c0792d6df7"
+    },
+    {
+      "path": "project_status.json",
+      "size_bytes": 636,
+      "sha256": "e0cb7223eb545d173eaa8c890d6380ed6d7c9e75415ba84ec0034cfe5ac0cc59"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 95,
+      "sha256": "082ab764b398a344f050132dfb7742ba72e62fa570ffead500fc164850f03b2e"
+    },
+    {
+      "path": "src/dicemind/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/dicemind/core.py",
+      "size_bytes": 3637,
+      "sha256": "41584ddbe64c2cc969a04957d4eabb5c58185bb53b8cfae95aece9969a45e8e6"
+    },
+    {
+      "path": "src/dicemind/env.py",
+      "size_bytes": 1409,
+      "sha256": "6e8621091e5c9e88595ba98331557d516d827fc940d014b4cbea0bdde293def6"
+    },
+    {
+      "path": "src/dicemind/render.py",
+      "size_bytes": 1583,
+      "sha256": "611a3eadfd0c682f54ef6d43dc8bb8d67b7fd14ac0eb20305c85e7198825af22"
+    },
+    {
+      "path": "tests/qa.py",
+      "size_bytes": 8900,
+      "sha256": "fee4fc2c239830d37722296a9ea0acac8715d3ec325f260eade54188884a3129"
+    }
+  ],
+  "stage": 3,
+  "state": "CANDIDATE"
+}

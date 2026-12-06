@@ -1,0 +1,21 @@
+{
+  "PASS": 1440,
+  "FAIL": 0,
+  "SKIP": 0,
+  "gate": "PASS",
+  "new_runs": 60,
+  "control_runs": 30,
+  "new_interactions": 3072000,
+  "checkpoints": 2340,
+  "new_models": 30,
+  "new_q_tables": 30,
+  "completed_new_episodes": 450481,
+  "potential_scale": 20.0,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cpu",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2"
+  }
+}

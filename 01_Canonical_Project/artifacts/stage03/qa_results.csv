@@ -1,0 +1,209 @@
+test,passed
+Q-learning TD target,True
+SARSA TD target,True
+terminal target,True
+epsilon zero,True
+epsilon one,True
+disjoint seeds,True
+exact budget,True
+30 manifest runs,True
+manifest combinations,True
+30 BFS oracle,True
+30 VI oracle,True
+30 DP oracle,True
+30 BFS replay,True
+30 DP replay,True
+50 BFS oracle,True
+50 VI oracle,True
+50 DP oracle,True
+50 BFS replay,True
+50 DP replay,True
+100 BFS oracle,True
+100 VI oracle,True
+100 DP oracle,True
+100 BFS replay,True
+100 DP replay,True
+core-30-q-learning-42: budget and checkpoints,True
+core-30-q-learning-42: interaction accounting,True
+core-30-q-learning-42: Q table validity,True
+core-30-q-learning-42: oracle bounds,True
+core-30-q-learning-42: final checkpoint replay,True
+core-30-q-learning-123: budget and checkpoints,True
+core-30-q-learning-123: interaction accounting,True
+core-30-q-learning-123: Q table validity,True
+core-30-q-learning-123: oracle bounds,True
+core-30-q-learning-123: final checkpoint replay,True
+core-30-q-learning-2026: budget and checkpoints,True
+core-30-q-learning-2026: interaction accounting,True
+core-30-q-learning-2026: Q table validity,True
+core-30-q-learning-2026: oracle bounds,True
+core-30-q-learning-2026: final checkpoint replay,True
+core-30-q-learning-31415: budget and checkpoints,True
+core-30-q-learning-31415: interaction accounting,True
+core-30-q-learning-31415: Q table validity,True
+core-30-q-learning-31415: oracle bounds,True
+core-30-q-learning-31415: final checkpoint replay,True
+core-30-q-learning-27182: budget and checkpoints,True
+core-30-q-learning-27182: interaction accounting,True
+core-30-q-learning-27182: Q table validity,True
+core-30-q-learning-27182: oracle bounds,True
+core-30-q-learning-27182: final checkpoint replay,True
+core-30-sarsa-42: budget and checkpoints,True
+core-30-sarsa-42: interaction accounting,True
+core-30-sarsa-42: Q table validity,True
+core-30-sarsa-42: oracle bounds,True
+core-30-sarsa-42: final checkpoint replay,True
+core-30-sarsa-123: budget and checkpoints,True
+core-30-sarsa-123: interaction accounting,True
+core-30-sarsa-123: Q table validity,True
+core-30-sarsa-123: oracle bounds,True
+core-30-sarsa-123: final checkpoint replay,True
+core-30-sarsa-2026: budget and checkpoints,True
+core-30-sarsa-2026: interaction accounting,True
+core-30-sarsa-2026: Q table validity,True
+core-30-sarsa-2026: oracle bounds,True
+core-30-sarsa-2026: final checkpoint replay,True
+core-30-sarsa-31415: budget and checkpoints,True
+core-30-sarsa-31415: interaction accounting,True
+core-30-sarsa-31415: Q table validity,True
+core-30-sarsa-31415: oracle bounds,True
+core-30-sarsa-31415: final checkpoint replay,True
+core-30-sarsa-27182: budget and checkpoints,True
+core-30-sarsa-27182: interaction accounting,True
+core-30-sarsa-27182: Q table validity,True
+core-30-sarsa-27182: oracle bounds,True
+core-30-sarsa-27182: final checkpoint replay,True
+core-50-q-learning-42: budget and checkpoints,True
+core-50-q-learning-42: interaction accounting,True
+core-50-q-learning-42: Q table validity,True
+core-50-q-learning-42: oracle bounds,True
+core-50-q-learning-42: final checkpoint replay,True
+core-50-q-learning-123: budget and checkpoints,True
+core-50-q-learning-123: interaction accounting,True
+core-50-q-learning-123: Q table validity,True
+core-50-q-learning-123: oracle bounds,True
+core-50-q-learning-123: final checkpoint replay,True
+core-50-q-learning-2026: budget and checkpoints,True
+core-50-q-learning-2026: interaction accounting,True
+core-50-q-learning-2026: Q table validity,True
+core-50-q-learning-2026: oracle bounds,True
+core-50-q-learning-2026: final checkpoint replay,True
+core-50-q-learning-31415: budget and checkpoints,True
+core-50-q-learning-31415: interaction accounting,True
+core-50-q-learning-31415: Q table validity,True
+core-50-q-learning-31415: oracle bounds,True
+core-50-q-learning-31415: final checkpoint replay,True
+core-50-q-learning-27182: budget and checkpoints,True
+core-50-q-learning-27182: interaction accounting,True
+core-50-q-learning-27182: Q table validity,True
+core-50-q-learning-27182: oracle bounds,True
+core-50-q-learning-27182: final checkpoint replay,True
+core-50-sarsa-42: budget and checkpoints,True
+core-50-sarsa-42: interaction accounting,True
+core-50-sarsa-42: Q table validity,True
+core-50-sarsa-42: oracle bounds,True
+core-50-sarsa-42: final checkpoint replay,True
+core-50-sarsa-123: budget and checkpoints,True
+core-50-sarsa-123: interaction accounting,True
+core-50-sarsa-123: Q table validity,True
+core-50-sarsa-123: oracle bounds,True
+core-50-sarsa-123: final checkpoint replay,True
+core-50-sarsa-2026: budget and checkpoints,True
+core-50-sarsa-2026: interaction accounting,True
+core-50-sarsa-2026: Q table validity,True
+core-50-sarsa-2026: oracle bounds,True
+core-50-sarsa-2026: final checkpoint replay,True
+core-50-sarsa-31415: budget and checkpoints,True
+core-50-sarsa-31415: interaction accounting,True
+core-50-sarsa-31415: Q table validity,True
+core-50-sarsa-31415: oracle bounds,True
+core-50-sarsa-31415: final checkpoint replay,True
+core-50-sarsa-27182: budget and checkpoints,True
+core-50-sarsa-27182: interaction accounting,True
+core-50-sarsa-27182: Q table validity,True
+core-50-sarsa-27182: oracle bounds,True
+core-50-sarsa-27182: final checkpoint replay,True
+core-100-q-learning-42: budget and checkpoints,True
+core-100-q-learning-42: interaction accounting,True
+core-100-q-learning-42: Q table validity,True
+core-100-q-learning-42: oracle bounds,True
+core-100-q-learning-42: final checkpoint replay,True
+core-100-q-learning-123: budget and checkpoints,True
+core-100-q-learning-123: interaction accounting,True
+core-100-q-learning-123: Q table validity,True
+core-100-q-learning-123: oracle bounds,True
+core-100-q-learning-123: final checkpoint replay,True
+core-100-q-learning-2026: budget and checkpoints,True
+core-100-q-learning-2026: interaction accounting,True
+core-100-q-learning-2026: Q table validity,True
+core-100-q-learning-2026: oracle bounds,True
+core-100-q-learning-2026: final checkpoint replay,True
+core-100-q-learning-31415: budget and checkpoints,True
+core-100-q-learning-31415: interaction accounting,True
+core-100-q-learning-31415: Q table validity,True
+core-100-q-learning-31415: oracle bounds,True
+core-100-q-learning-31415: final checkpoint replay,True
+core-100-q-learning-27182: budget and checkpoints,True
+core-100-q-learning-27182: interaction accounting,True
+core-100-q-learning-27182: Q table validity,True
+core-100-q-learning-27182: oracle bounds,True
+core-100-q-learning-27182: final checkpoint replay,True
+core-100-sarsa-42: budget and checkpoints,True
+core-100-sarsa-42: interaction accounting,True
+core-100-sarsa-42: Q table validity,True
+core-100-sarsa-42: oracle bounds,True
+core-100-sarsa-42: final checkpoint replay,True
+core-100-sarsa-123: budget and checkpoints,True
+core-100-sarsa-123: interaction accounting,True
+core-100-sarsa-123: Q table validity,True
+core-100-sarsa-123: oracle bounds,True
+core-100-sarsa-123: final checkpoint replay,True
+core-100-sarsa-2026: budget and checkpoints,True
+core-100-sarsa-2026: interaction accounting,True
+core-100-sarsa-2026: Q table validity,True
+core-100-sarsa-2026: oracle bounds,True
+core-100-sarsa-2026: final checkpoint replay,True
+core-100-sarsa-31415: budget and checkpoints,True
+core-100-sarsa-31415: interaction accounting,True
+core-100-sarsa-31415: Q table validity,True
+core-100-sarsa-31415: oracle bounds,True
+core-100-sarsa-31415: final checkpoint replay,True
+core-100-sarsa-27182: budget and checkpoints,True
+core-100-sarsa-27182: interaction accounting,True
+core-100-sarsa-27182: Q table validity,True
+core-100-sarsa-27182: oracle bounds,True
+core-100-sarsa-27182: final checkpoint replay,True
+all saved model IDs,True
+core-30-q-learning-42 saved replay,True
+core-30-q-learning-123 saved replay,True
+core-30-q-learning-2026 saved replay,True
+core-30-q-learning-31415 saved replay,True
+core-30-q-learning-27182 saved replay,True
+core-30-sarsa-42 saved replay,True
+core-30-sarsa-123 saved replay,True
+core-30-sarsa-2026 saved replay,True
+core-30-sarsa-31415 saved replay,True
+core-30-sarsa-27182 saved replay,True
+core-50-q-learning-42 saved replay,True
+core-50-q-learning-123 saved replay,True
+core-50-q-learning-2026 saved replay,True
+core-50-q-learning-31415 saved replay,True
+core-50-q-learning-27182 saved replay,True
+core-50-sarsa-42 saved replay,True
+core-50-sarsa-123 saved replay,True
+core-50-sarsa-2026 saved replay,True
+core-50-sarsa-31415 saved replay,True
+core-50-sarsa-27182 saved replay,True
+core-100-q-learning-42 saved replay,True
+core-100-q-learning-123 saved replay,True
+core-100-q-learning-2026 saved replay,True
+core-100-q-learning-31415 saved replay,True
+core-100-q-learning-27182 saved replay,True
+core-100-sarsa-42 saved replay,True
+core-100-sarsa-123 saved replay,True
+core-100-sarsa-2026 saved replay,True
+core-100-sarsa-31415 saved replay,True
+core-100-sarsa-27182 saved replay,True
+repeat seed reproducible,True
+all final runs,True
+all capped paths valid,True

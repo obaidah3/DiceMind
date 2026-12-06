@@ -1,0 +1,48 @@
+{
+  "analysis_source": {
+    "changes": [
+      "DataFrame mode accesses use bracket column indexing at all six locations",
+      "run_selected_modes disabled to prevent accidental retraining",
+      "export_progress attaches run_id/mode/board/algorithm/seed to each training episode",
+      "seed-level Student-t confidence intervals for rate metrics intersect [0,1] while retaining raw endpoints",
+      "QA exported as valid CSV plus JSON"
+    ],
+    "path": "artifacts/source/stage07_analysis_runner.py",
+    "sha256": "6c9edf965a59db75c80fc24bfbbd87d3a037824d22f3dc73aa37f4659746dbc0"
+  },
+  "candidate_lock_unchanged": true,
+  "canonical_project_modified": false,
+  "confidence_intervals": {
+    "method": "two-sided Student-t 95% interval across seed-level model summaries; proportion/rate intervals intersected with [0,1]",
+    "rate_intervals_intersected": 8,
+    "rate_summary_rows": 108,
+    "unbounded_endpoints_retained": true,
+    "unit": "independently trained model seed"
+  },
+  "created_at_utc": "2026-12-05T11:43:41Z",
+  "models_unchanged": true,
+  "pre_repair_analysis_source": {
+    "note": "Pandas-column-corrected runner used for the preceding reanalysis export; preserved for audit only.",
+    "path": "artifacts/source/stage07_analysis_runner_pre_repair.py",
+    "sha256": "6f0ce115c658fed2bb4a474ae0b5623d956b3692421693dc489b08637600ba26"
+  },
+  "purpose": "post-run analysis and review repair; no model training performed",
+  "stage": 7,
+  "status": "CANDIDATE_NOT_APPROVED",
+  "training_episode_provenance": {
+    "artifact": "artifacts/advanced_training_episodes.csv.gz",
+    "cache_required_for_reconstruction": false,
+    "mapping_basis": "export_progress iterates sorted adv-*.json.gz cache filenames; flattened table segment resets in interactions; sorted run_id segment order exactly matches per-run episode counts and interaction accounting",
+    "per_run_counts_reconciled": true,
+    "per_run_interactions_reconciled": true,
+    "rows": 1106226,
+    "runs": 180
+  },
+  "training_source": {
+    "candidate_lock_runner_sha256": "65b5e4cc9ecbbd6496f3d5965324ee4637ed4d1cc62534c81143945127b16559",
+    "lock_unchanged": true,
+    "path": "artifacts/source/stage07_runner.py",
+    "sha256": "65b5e4cc9ecbbd6496f3d5965324ee4637ed4d1cc62534c81143945127b16559"
+  },
+  "training_unchanged": true
+}

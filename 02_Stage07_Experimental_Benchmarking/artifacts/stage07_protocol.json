@@ -1,0 +1,52 @@
+{
+  "advanced_modes": [
+    "stochastic",
+    "shield",
+    "dynamic",
+    "competitive"
+  ],
+  "algorithms": [
+    "DQN",
+    "PPO",
+    "A2C"
+  ],
+  "boards": [
+    30,
+    50,
+    100
+  ],
+  "checkpoint_interval": 2048,
+  "checkpoint_probe": "one fixed validation probe per checkpoint; diagnostic only",
+  "competitive_interpretation": "single-agent policy against the fixed deterministic opponent; not MARL",
+  "core_retraining": false,
+  "deterministic_evaluation_episodes_per_run": 1,
+  "dynamic_evaluation": {
+    "test_boards_per_size": 100,
+    "test_is_held_out": true,
+    "train_diagnostic_boards_per_size": 50,
+    "validation_boards_per_size": 50
+  },
+  "expected_advanced_interactions": 9216000,
+  "expected_advanced_runs": 180,
+  "interactions_per_run": 51200,
+  "n_envs": 1,
+  "primary_statistical_unit": "independently trained model seed",
+  "reuse": {
+    "stage03_fixed_runs": 30,
+    "stage04_fixed_runs": 45,
+    "stage06_comparison_records": 90
+  },
+  "stage": 7,
+  "status": "CANDIDATE_NOT_APPROVED",
+  "stochastic_evaluation_episodes_per_run": 100,
+  "test_policy_selection": "no test-set model selection or hyperparameter tuning",
+  "title": "Experimental Benchmarking",
+  "training_device": "cpu",
+  "training_seeds": [
+    42,
+    123,
+    2026,
+    31415,
+    27182
+  ]
+}

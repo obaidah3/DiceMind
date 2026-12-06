@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "checks": {
+    "model_files_hash_crc_and_forward": true,
+    "all_180_model_files_checked": true,
+    "run_matrix_complete": true,
+    "interaction_budget_exact": true,
+    "statistical_artifacts_present": true,
+    "stage07_qa_preserved": true
+  },
+  "models": 180,
+  "synthetic_policy_forward_passes": 180,
+  "probe_action_parity": [
+    {
+      "probe": "adv-stochastic-30-dqn-42",
+      "matched": 9,
+      "total": 9,
+      "rate": 1.0
+    },
+    {
+      "probe": "adv-shield-30-dqn-42",
+      "matched": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    {
+      "probe": "adv-competitive-30-dqn-42",
+      "matched": 3,
+      "total": 3,
+      "rate": 1.0
+    }
+  ],
+  "note": "Stable-Baselines3 package is not installed in the build container; every SB3 policy.pth state dictionary was hash/CRC checked, shape-checked, and executed through its recorded MLP architecture. Final Stable-Baselines3 .load() remains a deployment-runtime check."
+}

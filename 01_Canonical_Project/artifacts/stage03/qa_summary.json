@@ -1,0 +1,20 @@
+{
+  "PASS": 208,
+  "FAIL": 0,
+  "SKIP": 0,
+  "gate": "PASS",
+  "runtime": "Gymnasium",
+  "final_runs": 30,
+  "pilot_runs": 12,
+  "final_interactions": 1536000,
+  "pilot_interactions": 49152,
+  "hyperparameters": {
+    "alpha": 0.15,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "decay_fraction": 0.8
+  },
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "config_sha256": "8354986eebcb62a676a4c0be07d947e117f145850ef791ccd9547d461e7e5fae"
+}

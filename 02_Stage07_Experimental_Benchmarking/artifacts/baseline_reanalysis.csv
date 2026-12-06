@@ -1,0 +1,16 @@
+board,policy,episodes,success_mean,success_sd,moves_mean,moves_sd,reward_mean,reward_sd,discounted_return_mean,discounted_return_sd,timeout_mean,timeout_sd,interpretation
+30,BFS,1,1.0,0.0,3.0,0.0,140.0,0.0,133.48999999999998,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+30,Finite DP,1,1.0,0.0,3.0,0.0,140.0,0.0,133.48999999999998,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+30,Heuristic,1,1.0,0.0,3.0,0.0,140.0,0.0,133.48999999999998,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+30,Random,100,1.0,0.0,13.71,7.406378632263169,54.13,57.53833241387605,38.345354503470894,52.27143447093021,0.0,0.0,descriptive baseline; episodes are not independent trained models
+30,Value Iteration,1,1.0,0.0,3.0,0.0,140.0,0.0,133.48999999999998,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+50,BFS,1,1.0,0.0,4.0,0.0,160.0,0.0,149.4853,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+50,Finite DP,1,1.0,0.0,4.0,0.0,160.0,0.0,149.4853,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+50,Heuristic,1,1.0,0.0,4.0,0.0,160.0,0.0,149.4853,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+50,Random,100,1.0,0.0,20.3,8.12714618119454,44.44,60.98307763286268,25.135939554820403,46.47420364114289,0.0,0.0,descriptive baseline; episodes are not independent trained models
+50,Value Iteration,1,1.0,0.0,4.0,0.0,160.0,0.0,149.4853,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+100,BFS,1,1.0,0.0,8.0,0.0,177.0,0.0,150.61017375099297,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+100,Finite DP,1,1.0,0.0,8.0,0.0,177.0,0.0,150.61017375099297,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+100,Heuristic,1,1.0,0.0,9.0,0.0,176.0,0.0,149.73532879805944,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models
+100,Random,100,1.0,0.0,35.93,13.220931521758605,27.0,82.21160182570021,7.930636076678137,51.23190649441916,0.0,0.0,descriptive baseline; episodes are not independent trained models
+100,Value Iteration,1,1.0,0.0,8.0,0.0,177.0,0.0,150.61017375099297,0.0,0.0,0.0,descriptive baseline; episodes are not independent trained models

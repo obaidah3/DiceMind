@@ -1,0 +1,6 @@
+numpy>=1.26
+matplotlib>=3.8
+Pillow>=10
+gymnasium>=1.0,<2
+stable-baselines3>=2.5,<3
+pandas>=2.0

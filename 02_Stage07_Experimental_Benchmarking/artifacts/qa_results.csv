@@ -1,0 +1,44 @@
+detail,passed,test
+found 180 completed runs,True,full advanced run matrix
+,True,unique run IDs
+,True,exact training interactions
+,True,"180 x 51,200 total interactions"
+,True,all modes represented
+,True,all algorithms represented
+,True,all board sizes represented
+,True,five independent final seeds per cell
+expected 26 points per run,True,all post-update checkpoint schedules
+,True,expected checkpoint total
+,True,checkpoint coverage for all runs
+,True,all run manifest rows completed
+,True,evaluation rows finite
+,True,no duplicate evaluation episodes
+"actual={'test': 1500, 'train': 750, 'validation': 750}, expected={'train': 750, 'validation': 750, 'test': 1500}",True,N=30 dynamic held-out evaluation counts
+"actual={'test': 1500, 'train': 750, 'validation': 750}, expected={'train': 750, 'validation': 750, 'test': 1500}",True,N=50 dynamic held-out evaluation counts
+"actual={'test': 1500, 'train': 750, 'validation': 750}, expected={'train': 750, 'validation': 750, 'test': 1500}",True,N=100 dynamic held-out evaluation counts
+per-run count should be 100,True,stochastic evaluation episode count
+per-run count should be 1,True,shield evaluation episode count
+per-run count should be 1,True,competitive evaluation episode count
+"actual={'competitive': 45, 'dynamic': 9000, 'shield': 45, 'stochastic': 4500}, expected={'stochastic': 4500, 'shield': 45, 'dynamic': 9000, 'competitive': 45}",True,exact evaluation matrix coverage
+found 180,True,saved model count
+,True,probe trace artifact exists
+,True,one replay-verified trace per model
+,True,all saved model hashes
+,True,environment preflight artifact exists
+,True,environment preflight checks
+,True,baseline evaluation artifact exists
+,True,baseline policies cover the four extension modes
+"actual={'competitive': 306, 'dynamic': 1200, 'shield': 6, 'stochastic': 900}, expected={'stochastic': 900, 'shield': 6, 'dynamic': 1200, 'competitive': 306}",True,exact reference baseline evaluation coverage
+rows=1106226,True,training episode rows reconstructed
+runs=180,True,training episode provenance covers 180 runs
+all 180 segment counts match completed_training_episodes,True,per-run episode counts reconcile
+"last completed interaction + partial episode moves = 51,200 for every run",True,per-run interaction accounting reconciles
+run_id/mode/board/algorithm/seed populated for every row,True,training provenance metadata non-null
+"108 rate summary rows within [0,1]; 8 intersected",True,rate confidence intervals bounded
+original t-interval endpoints retained for transparency,True,unbounded CI endpoints retained
+syntax compile passed; sha256=6c9edf965a59db75c80fc24bfbbd87d3a037824d22f3dc73aa37f4659746dbc0,True,analysis runner syntax compiles
+65b5e4cc9ecbbd6496f3d5965324ee4637ed4d1cc62534c81143945127b16559,True,original training runner matches candidate lock
+all six DataFrame accesses use bracket indexing,True,all six Pandas mode references fixed in analysis runner
+8cb7b056410e1747554c1596e6605857576dd5d4e69682a40216cf5665b6e2a0,True,candidate lock unchanged
+verified=180/180,True,all 180 saved model hashes match
+rows=30,True,QA results CSV is valid CSV

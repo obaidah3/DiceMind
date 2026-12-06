@@ -1,0 +1,252 @@
+test,passed
+manifest exact combinations,True
+single environment and aligned rollout,True
+disjoint pilot seeds,True
+30 oracle agreement,True
+50 oracle agreement,True
+100 oracle agreement,True
+pilot DQN/30/7,True
+pilot DQN/30/19,True
+pilot DQN/50/7,True
+pilot DQN/50/19,True
+pilot DQN/100/7,True
+pilot DQN/100/19,True
+core-30-dqn-42 exact budget,True
+core-30-dqn-42 checkpoints,True
+core-30-dqn-42 final evaluation agreement,True
+core-30-dqn-42 oracle bound,True
+core-30-dqn-42 saved model replay,True
+core-30-dqn-123 exact budget,True
+core-30-dqn-123 checkpoints,True
+core-30-dqn-123 final evaluation agreement,True
+core-30-dqn-123 oracle bound,True
+core-30-dqn-123 saved model replay,True
+core-30-dqn-2026 exact budget,True
+core-30-dqn-2026 checkpoints,True
+core-30-dqn-2026 final evaluation agreement,True
+core-30-dqn-2026 oracle bound,True
+core-30-dqn-2026 saved model replay,True
+core-30-dqn-31415 exact budget,True
+core-30-dqn-31415 checkpoints,True
+core-30-dqn-31415 final evaluation agreement,True
+core-30-dqn-31415 oracle bound,True
+core-30-dqn-31415 saved model replay,True
+core-30-dqn-27182 exact budget,True
+core-30-dqn-27182 checkpoints,True
+core-30-dqn-27182 final evaluation agreement,True
+core-30-dqn-27182 oracle bound,True
+core-30-dqn-27182 saved model replay,True
+core-50-dqn-42 exact budget,True
+core-50-dqn-42 checkpoints,True
+core-50-dqn-42 final evaluation agreement,True
+core-50-dqn-42 oracle bound,True
+core-50-dqn-42 saved model replay,True
+core-50-dqn-123 exact budget,True
+core-50-dqn-123 checkpoints,True
+core-50-dqn-123 final evaluation agreement,True
+core-50-dqn-123 oracle bound,True
+core-50-dqn-123 saved model replay,True
+core-50-dqn-2026 exact budget,True
+core-50-dqn-2026 checkpoints,True
+core-50-dqn-2026 final evaluation agreement,True
+core-50-dqn-2026 oracle bound,True
+core-50-dqn-2026 saved model replay,True
+core-50-dqn-31415 exact budget,True
+core-50-dqn-31415 checkpoints,True
+core-50-dqn-31415 final evaluation agreement,True
+core-50-dqn-31415 oracle bound,True
+core-50-dqn-31415 saved model replay,True
+core-50-dqn-27182 exact budget,True
+core-50-dqn-27182 checkpoints,True
+core-50-dqn-27182 final evaluation agreement,True
+core-50-dqn-27182 oracle bound,True
+core-50-dqn-27182 saved model replay,True
+core-100-dqn-42 exact budget,True
+core-100-dqn-42 checkpoints,True
+core-100-dqn-42 final evaluation agreement,True
+core-100-dqn-42 oracle bound,True
+core-100-dqn-42 saved model replay,True
+core-100-dqn-123 exact budget,True
+core-100-dqn-123 checkpoints,True
+core-100-dqn-123 final evaluation agreement,True
+core-100-dqn-123 oracle bound,True
+core-100-dqn-123 saved model replay,True
+core-100-dqn-2026 exact budget,True
+core-100-dqn-2026 checkpoints,True
+core-100-dqn-2026 final evaluation agreement,True
+core-100-dqn-2026 oracle bound,True
+core-100-dqn-2026 saved model replay,True
+core-100-dqn-31415 exact budget,True
+core-100-dqn-31415 checkpoints,True
+core-100-dqn-31415 final evaluation agreement,True
+core-100-dqn-31415 oracle bound,True
+core-100-dqn-31415 saved model replay,True
+core-100-dqn-27182 exact budget,True
+core-100-dqn-27182 checkpoints,True
+core-100-dqn-27182 final evaluation agreement,True
+core-100-dqn-27182 oracle bound,True
+core-100-dqn-27182 saved model replay,True
+pilot PPO/30/7,True
+pilot PPO/30/19,True
+pilot PPO/50/7,True
+pilot PPO/50/19,True
+pilot PPO/100/7,True
+pilot PPO/100/19,True
+core-30-ppo-42 exact budget,True
+core-30-ppo-42 checkpoints,True
+core-30-ppo-42 final evaluation agreement,True
+core-30-ppo-42 oracle bound,True
+core-30-ppo-42 saved model replay,True
+core-30-ppo-123 exact budget,True
+core-30-ppo-123 checkpoints,True
+core-30-ppo-123 final evaluation agreement,True
+core-30-ppo-123 oracle bound,True
+core-30-ppo-123 saved model replay,True
+core-30-ppo-2026 exact budget,True
+core-30-ppo-2026 checkpoints,True
+core-30-ppo-2026 final evaluation agreement,True
+core-30-ppo-2026 oracle bound,True
+core-30-ppo-2026 saved model replay,True
+core-30-ppo-31415 exact budget,True
+core-30-ppo-31415 checkpoints,True
+core-30-ppo-31415 final evaluation agreement,True
+core-30-ppo-31415 oracle bound,True
+core-30-ppo-31415 saved model replay,True
+core-30-ppo-27182 exact budget,True
+core-30-ppo-27182 checkpoints,True
+core-30-ppo-27182 final evaluation agreement,True
+core-30-ppo-27182 oracle bound,True
+core-30-ppo-27182 saved model replay,True
+core-50-ppo-42 exact budget,True
+core-50-ppo-42 checkpoints,True
+core-50-ppo-42 final evaluation agreement,True
+core-50-ppo-42 oracle bound,True
+core-50-ppo-42 saved model replay,True
+core-50-ppo-123 exact budget,True
+core-50-ppo-123 checkpoints,True
+core-50-ppo-123 final evaluation agreement,True
+core-50-ppo-123 oracle bound,True
+core-50-ppo-123 saved model replay,True
+core-50-ppo-2026 exact budget,True
+core-50-ppo-2026 checkpoints,True
+core-50-ppo-2026 final evaluation agreement,True
+core-50-ppo-2026 oracle bound,True
+core-50-ppo-2026 saved model replay,True
+core-50-ppo-31415 exact budget,True
+core-50-ppo-31415 checkpoints,True
+core-50-ppo-31415 final evaluation agreement,True
+core-50-ppo-31415 oracle bound,True
+core-50-ppo-31415 saved model replay,True
+core-50-ppo-27182 exact budget,True
+core-50-ppo-27182 checkpoints,True
+core-50-ppo-27182 final evaluation agreement,True
+core-50-ppo-27182 oracle bound,True
+core-50-ppo-27182 saved model replay,True
+core-100-ppo-42 exact budget,True
+core-100-ppo-42 checkpoints,True
+core-100-ppo-42 final evaluation agreement,True
+core-100-ppo-42 oracle bound,True
+core-100-ppo-42 saved model replay,True
+core-100-ppo-123 exact budget,True
+core-100-ppo-123 checkpoints,True
+core-100-ppo-123 final evaluation agreement,True
+core-100-ppo-123 oracle bound,True
+core-100-ppo-123 saved model replay,True
+core-100-ppo-2026 exact budget,True
+core-100-ppo-2026 checkpoints,True
+core-100-ppo-2026 final evaluation agreement,True
+core-100-ppo-2026 oracle bound,True
+core-100-ppo-2026 saved model replay,True
+core-100-ppo-31415 exact budget,True
+core-100-ppo-31415 checkpoints,True
+core-100-ppo-31415 final evaluation agreement,True
+core-100-ppo-31415 oracle bound,True
+core-100-ppo-31415 saved model replay,True
+core-100-ppo-27182 exact budget,True
+core-100-ppo-27182 checkpoints,True
+core-100-ppo-27182 final evaluation agreement,True
+core-100-ppo-27182 oracle bound,True
+core-100-ppo-27182 saved model replay,True
+pilot A2C/30/7,True
+pilot A2C/30/19,True
+pilot A2C/50/7,True
+pilot A2C/50/19,True
+pilot A2C/100/7,True
+pilot A2C/100/19,True
+core-30-a2c-42 exact budget,True
+core-30-a2c-42 checkpoints,True
+core-30-a2c-42 final evaluation agreement,True
+core-30-a2c-42 oracle bound,True
+core-30-a2c-42 saved model replay,True
+core-30-a2c-123 exact budget,True
+core-30-a2c-123 checkpoints,True
+core-30-a2c-123 final evaluation agreement,True
+core-30-a2c-123 oracle bound,True
+core-30-a2c-123 saved model replay,True
+core-30-a2c-2026 exact budget,True
+core-30-a2c-2026 checkpoints,True
+core-30-a2c-2026 final evaluation agreement,True
+core-30-a2c-2026 oracle bound,True
+core-30-a2c-2026 saved model replay,True
+core-30-a2c-31415 exact budget,True
+core-30-a2c-31415 checkpoints,True
+core-30-a2c-31415 final evaluation agreement,True
+core-30-a2c-31415 oracle bound,True
+core-30-a2c-31415 saved model replay,True
+core-30-a2c-27182 exact budget,True
+core-30-a2c-27182 checkpoints,True
+core-30-a2c-27182 final evaluation agreement,True
+core-30-a2c-27182 oracle bound,True
+core-30-a2c-27182 saved model replay,True
+core-50-a2c-42 exact budget,True
+core-50-a2c-42 checkpoints,True
+core-50-a2c-42 final evaluation agreement,True
+core-50-a2c-42 oracle bound,True
+core-50-a2c-42 saved model replay,True
+core-50-a2c-123 exact budget,True
+core-50-a2c-123 checkpoints,True
+core-50-a2c-123 final evaluation agreement,True
+core-50-a2c-123 oracle bound,True
+core-50-a2c-123 saved model replay,True
+core-50-a2c-2026 exact budget,True
+core-50-a2c-2026 checkpoints,True
+core-50-a2c-2026 final evaluation agreement,True
+core-50-a2c-2026 oracle bound,True
+core-50-a2c-2026 saved model replay,True
+core-50-a2c-31415 exact budget,True
+core-50-a2c-31415 checkpoints,True
+core-50-a2c-31415 final evaluation agreement,True
+core-50-a2c-31415 oracle bound,True
+core-50-a2c-31415 saved model replay,True
+core-50-a2c-27182 exact budget,True
+core-50-a2c-27182 checkpoints,True
+core-50-a2c-27182 final evaluation agreement,True
+core-50-a2c-27182 oracle bound,True
+core-50-a2c-27182 saved model replay,True
+core-100-a2c-42 exact budget,True
+core-100-a2c-42 checkpoints,True
+core-100-a2c-42 final evaluation agreement,True
+core-100-a2c-42 oracle bound,True
+core-100-a2c-42 saved model replay,True
+core-100-a2c-123 exact budget,True
+core-100-a2c-123 checkpoints,True
+core-100-a2c-123 final evaluation agreement,True
+core-100-a2c-123 oracle bound,True
+core-100-a2c-123 saved model replay,True
+core-100-a2c-2026 exact budget,True
+core-100-a2c-2026 checkpoints,True
+core-100-a2c-2026 final evaluation agreement,True
+core-100-a2c-2026 oracle bound,True
+core-100-a2c-2026 saved model replay,True
+core-100-a2c-31415 exact budget,True
+core-100-a2c-31415 checkpoints,True
+core-100-a2c-31415 final evaluation agreement,True
+core-100-a2c-31415 oracle bound,True
+core-100-a2c-31415 saved model replay,True
+core-100-a2c-27182 exact budget,True
+core-100-a2c-27182 checkpoints,True
+core-100-a2c-27182 final evaluation agreement,True
+core-100-a2c-27182 oracle bound,True
+core-100-a2c-27182 saved model replay,True
+all runs and pilots,True
+all model IDs,True

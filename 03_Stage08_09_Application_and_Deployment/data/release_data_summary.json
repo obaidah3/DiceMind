@@ -1,0 +1,61 @@
+{
+  "stage07_candidate_status": {
+    "approved": false,
+    "canonical_project_modified": false,
+    "name": "Experimental Benchmarking",
+    "stage": 7,
+    "status": "CANDIDATE_COMPLETE_PENDING_INDEPENDENT_REVIEW"
+  },
+  "advanced_runs": 180,
+  "advanced_interactions": 9216000,
+  "models": 180,
+  "model_files_by_algorithm": {
+    "A2C": 60,
+    "DQN": 60,
+    "PPO": 60
+  },
+  "mode_count": 4,
+  "board_sizes": [
+    30,
+    50,
+    100
+  ],
+  "training_seeds": [
+    42,
+    123,
+    2026,
+    27182,
+    31415
+  ],
+  "stage07_qa": {
+    "FAIL": 0,
+    "PASS": 43,
+    "SKIP": 0,
+    "advanced_runs": 180,
+    "baseline_evaluation_episodes": 2412,
+    "checkpoints": 4680,
+    "evaluation_episodes": 13590,
+    "gate": "PASS",
+    "models": 180,
+    "new_interactions": 9216000,
+    "postrun_checks": 13,
+    "primary_unit": "independently trained model seed",
+    "rate_ci_rows": 108,
+    "rate_ci_rows_intersected_with_unit_interval": 8,
+    "status": "CANDIDATE_COMPLETE_PENDING_INDEPENDENT_REVIEW",
+    "training_episode_rows": 1106226,
+    "training_episode_runs_with_provenance": 180,
+    "versions": {
+      "device": "cpu",
+      "gymnasium": "1.4.0",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "python": "3.13.18",
+      "stable_baselines3": "2.9.2",
+      "torch": "2.14.1+cpu",
+      "torch_threads": 1
+    }
+  },
+  "source_archive": "DiceMind_Stage07_Review_Final (1).zip",
+  "source_archive_sha256": "9a8927837b4efce73e5c85aba469f219539c2d9f64bf7ef53edd80add80a5909"
+}
